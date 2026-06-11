@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login Form</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:#fafafa;
+}
+
+.login-box{
+    width:350px;
+    background:#fff;
+    border:1px solid #dbdbdb;
+    padding:40px;
+    text-align:center;
+}
+
+.logo{
+    font-size:40px;
+    font-weight:bold;
+    margin-bottom:30px;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    margin:6px 0;
+    border:1px solid #dbdbdb;
+    border-radius:4px;
+    background:#fafafa;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+    border:none;
+    border-radius:8px;
+    background:#0095f6;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0077cc;
+}
+
+.or{
+    margin:20px 0;
+    color:#8e8e8e;
+}
+
+a{
+    text-decoration:none;
+    color:#385185;
+    font-size:14px;
+}
+
+.signup{
+    margin-top:20px;
+    font-size:14px;
+}
+</style>
+</head>
+<body>
+
+<div class="login-box">
+    <div class="logo">MyApp</div>
+
+    <form>
+        <input type="text" placeholder="Phone number, username, or email" required>
+        <input type="password" placeholder="Password" required>
+
+        <button type="submit">Log In</button>
+    </form>
+
+    <div class="or">OR</div>
+
+    <a >Forgot password?</a>
+
+    <div class="signup">
+        Don't have an account?
+        <a >Sign up</a>
+    </div>
+</div>
+
+</body>
+</html>
